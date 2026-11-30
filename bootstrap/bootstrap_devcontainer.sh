@@ -24,7 +24,6 @@ if heading_if "Configurations" "configs"; then
 # ---------------------------------------------------------------------------- #
 
 subheading "General"
-symlink "curl/curlrc"            ".curlrc"
 symlink "git/config"             ".config/git/config"
 symlink "git/ignore"             ".config/git/ignore"
 symlink "sheldon/plugins.toml"   ".config/sheldon/plugins.toml"
