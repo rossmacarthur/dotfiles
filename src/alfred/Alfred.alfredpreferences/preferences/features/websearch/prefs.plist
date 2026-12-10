@@ -4,19 +4,6 @@
 <dict>
 	<key>customSites</key>
 	<dict>
-		<key>0728EF7C-FF40-4C4D-B4F9-934183D7A1BA</key>
-		<dict>
-			<key>enabled</key>
-			<true/>
-			<key>keyword</key>
-			<string>so</string>
-			<key>text</key>
-			<string>Open StackOverflow</string>
-			<key>url</key>
-			<string>https://stackoverflow.com</string>
-			<key>utf8</key>
-			<true/>
-		</dict>
 		<key>18AFEB6A-1AA1-4CEB-B6EF-141FCEACA080</key>
 		<dict>
 			<key>enabled</key>
@@ -40,30 +27,6 @@
 			<string>PyPI &gt; Project &gt;</string>
 			<key>url</key>
 			<string>https://pypi.org/project/{query}/</string>
-			<key>utf8</key>
-			<true/>
-		</dict>
-		<key>815973BA-70DB-48AE-A2A8-EF28E5666F56</key>
-		<dict>
-			<key>enabled</key>
-			<true/>
-			<key>keyword</key>
-			<string>linear</string>
-			<key>text</key>
-			<string>Open Linear</string>
-			<key>url</key>
-			<string>https://linear.app</string>
-		</dict>
-		<key>DDEF381E-9038-4469-8B44-5E2648A219F5</key>
-		<dict>
-			<key>enabled</key>
-			<true/>
-			<key>keyword</key>
-			<string>so</string>
-			<key>text</key>
-			<string>Search StackOverflow for {query}</string>
-			<key>url</key>
-			<string>https://stackoverflow.com/search?q={query}</string>
 			<key>utf8</key>
 			<true/>
 		</dict>
