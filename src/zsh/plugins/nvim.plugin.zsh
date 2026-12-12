@@ -21,3 +21,11 @@ autoload -Uz add-zsh-hook
 add-zsh-hook chpwd _nvim_report_directory
 add-zsh-hook precmd _nvim_report_directory
 _nvim_report_directory
+
+# Open a file in the existing Neovim session
+e() {
+    nvim --server "${NVIM}" --remote-expr "execute('wincmd p')" >/dev/null || return
+    if (( $# )); then
+        nvim --server "$NVIM" --remote "${@:a}"
+    fi
+}
