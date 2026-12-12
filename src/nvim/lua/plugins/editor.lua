@@ -147,11 +147,19 @@ return {
       },
     },
     opts = {
+      formatters = {
+        prettier_svg = {
+          command = "npx",
+          args = { "--yes", "prettier", "--parser", "html" },
+          stdin = true,
+        },
+      },
       formatters_by_ft = {
         ["_"] = { "trim_whitespace", "trim_newlines" },
         lua = { "stylua" },
         python = { "ruff_fix", "ruff_format" },
         rust = { "rustfmt" },
+        svg = { "prettier_svg" },
       },
       format_on_save = function(bufnr)
         if vim.b[bufnr].disable_autoformat then
