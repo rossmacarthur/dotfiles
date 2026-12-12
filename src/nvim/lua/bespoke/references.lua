@@ -1,8 +1,23 @@
 local M = {}
 
--- Select the path[:line[:column]] reference at the given position, excluding paths containing whitespace
+-- Select the reference whose span contains the clicked column
 local function parse(text, column)
-  -- The empty captures mark the bounds so we select the reference under the cursor
+  for first, path, line, last in text:gmatch('File%s+()"([^"]+)",%s+line%s+(%d+)()') do
+    if column >= first and column < last then
+      return { path = path, line = tonumber(line), column = 1 }
+    end
+  end
+
+  for first, body, last in text:gmatch("()`([^`]+)`()") do
+    if column >= first and column < last then
+      local path, line, col = body:match("^(.+):(%d+):(%d+)$")
+      if not path then
+        path, line = body:match("^(.+):(%d+)$")
+      end
+      return { path = path or body, line = tonumber(line) or 1, column = tonumber(col) or 1 }
+    end
+  end
+
   for first, path, line, col, last_column in text:gmatch("()([^%s\"'<>|%(%)%[%]:]+):?(%d*):?(%d*)()") do
     if column >= first and column < last_column then
       if first == 5 and (text:match("^%-%-%- a/") or text:match("^%+%+%+ b/")) then

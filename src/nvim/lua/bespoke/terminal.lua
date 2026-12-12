@@ -182,7 +182,7 @@ function M.click_reference()
   if M.owns_window(mouse.winid) then
     return "<Cmd>BespokeOpenReference!<CR>"
   end
-  return "<C-LeftMouse>"
+  return "<C-LeftMouse><Cmd>normal! zz<CR>"
 end
 
 local function update_directory(event)
