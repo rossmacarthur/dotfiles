@@ -1,6 +1,7 @@
 local roots = {
   vim.fs.joinpath(vim.env.RUSTUP_HOME or "~/.rustup", "toolchains"),
   vim.fs.joinpath(vim.env.CARGO_HOME or "~/.cargo", "registry"),
+  vim.fs.joinpath(vim.env.XDG_CACHE_HOME or "~/.cache", "ty"),
   vim.env.VIRTUAL_ENV,
 }
 for i, root in ipairs(roots) do
