@@ -44,6 +44,7 @@ vim.keymap.set({ "n", "x" }, "<Space>", "<Nop>")
 vim.keymap.set({ "n", "v", "i" }, "<ScrollWheelLeft>", "<Nop>")
 vim.keymap.set({ "n", "v", "i" }, "<ScrollWheelRight>", "<Nop>")
 vim.keymap.set("x", "<D-c>", '"+y', { desc = "Copy to OS clipboard" })
+vim.keymap.set("x", "gs", ":silent !sort -V<CR>", { desc = "Natural sort selected lines" })
 
 -- Custom filetype mappings
 vim.filetype.add({
