@@ -354,6 +354,7 @@ local groups = {
     ["@variable.builtin"] = { link = "Keyword" },
     ["@variable.builtin.javascript"] = { link = "Identifier" },
     ["@variable.builtin.typescript"] = { link = "Identifier" },
+    ["@variable.builtin.zsh"] = {},
     ["@variable.anonymous"] = { link = "Operator" },
     ["@variable.anonymous.rust"] = { link = "Identifier" },
     ["@variable.parameter"] = { link = "Identifier" },
