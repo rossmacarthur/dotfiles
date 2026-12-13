@@ -379,6 +379,7 @@ local groups = {
 
     ["@keyword"] = { link = "Keyword" },
     ["@keyword.scss"] = { link = "Statement" },
+    ["@keyword.go"] = { link = "Statement" },
     ["@keyword.function"] = { link = "Keyword" },
     ["@keyword.function.scss"] = { link = "Statement" },
     ["@keyword.macro.rust"] = { link = "Keyword" },
@@ -417,6 +418,8 @@ local groups = {
     ["@attribute.builtin.rust"] = { link = "Keyword" },
     ["@attribute.builtin.name.rust"] = { link = "Operator" },
 
+    ["@label"] = { link = "Boolean" },
+
     ["@tag"] = { link = "Keyword" },
     ["@tag.attribute"] = { link = "Identifier" },
     ["@tag.delimiter"] = { fg = c.muted },
@@ -424,6 +427,20 @@ local groups = {
 
   -- Language server
   lsp = {
+    ["@lsp.type.comment.go"] = {},
+    ["@lsp.type.function.go"] = {},
+    ["@lsp.type.keyword.go"] = {},
+    ["@lsp.type.label.go"] = {},
+    ["@lsp.type.macro.go"] = {},
+    ["@lsp.type.method.go"] = {},
+    ["@lsp.type.number.go"] = {},
+    ["@lsp.type.operator.go"] = {},
+    ["@lsp.type.parameter.go"] = {},
+    ["@lsp.type.string.go"] = {},
+    ["@lsp.type.type.go"] = {},
+    ["@lsp.type.typeParameter.go"] = {},
+    ["@lsp.type.variable.go"] = {},
+
     ["@lsp.type.component.vue"] = { link = "Type" },
     ["@lsp.type.const.rust"] = { link = "Constant" },
     ["@lsp.type.constParameter.rust"] = { link = "Type" },
@@ -446,6 +463,7 @@ local groups = {
     ["@lsp.typemod.selfKeyword.mutable.rust"] = { italic = true },
     ["@lsp.typemod.string.documentation.python"] = {},
     ["@lsp.typemod.variable.mutable.rust"] = { italic = true },
+    ["@lsp.typemod.variable.readonly.go"] = { link = "Constant" },
     ["@lsp.typemod.variable.readonly.javascript"] = { link = "Constant" },
     ["@lsp.typemod.variable.readonly.python"] = {},
     ["@lsp.typemod.variable.readonly.typescript"] = { link = "Constant" },
@@ -459,6 +477,7 @@ local groups = {
     ["DiagnosticInfo"] = { fg = c.muted },
     ["DiagnosticUnnecessary"] = { dim = true },
     ["DiagnosticUnderlineHint"] = {},
+    ["DiagnosticUnderlineInfo"] = {},
     ["DiagnosticUnderlineWarn"] = {},
     ["DiagnosticUnderlineError"] = {},
   },

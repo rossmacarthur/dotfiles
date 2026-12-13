@@ -47,7 +47,18 @@ return {
   },
   {
     "neovim/nvim-lspconfig",
-    ft = { "lua", "python", "rust", "typescript", "javascript", "vue" },
+    ft = {
+      "go",
+      "gomod",
+      "gowork",
+      "gotmpl",
+      "lua",
+      "python",
+      "rust",
+      "typescript",
+      "javascript",
+      "vue",
+    },
     config = function()
       vim.lsp.config("lua_ls", {
         settings = {
@@ -102,7 +113,7 @@ return {
         callback = function(args)
           vim.keymap.set({ "n", "x" }, "<leader>ca", vim.lsp.buf.code_action, {
             buffer = args.buf,
-            desc = "LSP Code Action",
+            desc = "Code action",
           })
           vim.keymap.set("n", "<leader>cd", vim.diagnostic.open_float, {
             buffer = args.buf,
@@ -126,7 +137,7 @@ return {
         end,
       })
       vim.lsp.document_color.enable(false)
-      vim.lsp.enable({ "lua_ls", "ty", "rust_analyzer", "vtsls", "vue_ls" })
+      vim.lsp.enable({ "gopls", "lua_ls", "ty", "rust_analyzer", "vtsls", "vue_ls" })
     end,
   },
   {
@@ -156,6 +167,7 @@ return {
       },
       formatters_by_ft = {
         ["_"] = { "trim_whitespace", "trim_newlines" },
+        go = { "gofmt" },
         lua = { "stylua" },
         python = { "ruff_fix", "ruff_format" },
         rust = { "rustfmt" },
