@@ -5,6 +5,9 @@ vim.g.mapleader = " "
 vim.g.loaded_netrw = 1
 vim.g.loaded_netrwPlugin = 1
 
+vim.opt.title = true
+vim.opt.titlestring = "nvim | %{fnamemodify(getcwd(), ':t')}"
+
 vim.opt.undofile = true
 vim.opt.undolevels = 1000
 
