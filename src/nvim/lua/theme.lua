@@ -424,6 +424,14 @@ local groups = {
     ["@tag"] = { link = "Keyword" },
     ["@tag.attribute"] = { link = "Identifier" },
     ["@tag.delimiter"] = { fg = c.muted },
+
+    ["@markup.heading"] = { fg = c.blue, bold = true },
+    ["@markup.strong"] = { fg = c.blue, bold = true },
+    ["@markup.italic"] = { fg = c.purple, italic = true },
+    ["@markup.link"] = {},
+    ["@markup.link.label"] = { link = "String" },
+    ["@markup.list"] = { fg = c.blue },
+    ["@markup.raw.markdown_inline"] = { link = "String" },
   },
 
   -- Language server
